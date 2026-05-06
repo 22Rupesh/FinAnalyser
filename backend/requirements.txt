@@ -1,0 +1,6 @@
+uvicorn
+python-multipart
+python-dotenv
+groq
+PyPDF2
+aiofiles
