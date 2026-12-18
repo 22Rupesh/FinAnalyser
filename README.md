@@ -280,6 +280,18 @@ User Upload → PDF Parser → Agent 1 → Agent 2 → Agent 3 → Dashboard
 
 ---
 
+## 🧪 Testing
+
+The backend ships with API and parser unit tests that stub the LLM pipeline, so no API key or network access is required:
+
+```bash
+cd backend
+pip install -r requirements.txt
+python -m pytest -q tests
+```
+
+---
+
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
